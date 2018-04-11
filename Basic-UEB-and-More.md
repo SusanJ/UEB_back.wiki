@@ -2,7 +2,7 @@ Welcome to the UEB_back wiki!
 
 This Wiki is intended for people who have some familiarity with braille in general and with UEB (Unified English Braille) in particular.  If you want more of an introduction to braille you might find <a href="http:www.dotlessbraille.org"> my website </a> useful.
 
-UEB is a very comprehensive braille code that includes a lot more than just literary braille.  However, I think it is useful to specify what I call Basic UEB which is intended to be a subset of UEB adequate for transcribing most non-technical material.
+UEB is a very comprehensive braille code that includes a lot more than just literary braille.  However, I think it is useful to specify what I refer to as <i>Basic UEB</i> which is intended to be a subset of UEB adequate for transcribing most non-technical material.
 
 [References to the Rulebook are to the <a href=http://www.iceb.org/ueb.html>The Rules of
 Unified English Braille, Second Edition, 2013 </a>.]
