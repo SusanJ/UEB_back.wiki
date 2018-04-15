@@ -26,4 +26,9 @@ The differencs between the use of XML-style  markup and UEB indicators is  illus
 (3) `A WWvery nice day.` 
 
 (4) `A PPvery nice day.TT` 
+
+The use of different versions depending on the scope of a braille indicator adds to the difficulty of automating the translation of print to braille and also of automating the backtranslation of braille to print. When translating marked-up print source to braille the print markup tags can't simply be translated to the corresponding braille symbols because
+their scopes have to be taken into account in order to determine the correct version of the corresponding braille start symbol and whether an explicit termination indicator is required. When backtranslating any explict start and termination indicators can of course be replaced by the corresponding markup depending on the particular format of the electronic print file being produced.  However, it is also necessary to insert explicit end tags in the correct locations in those situations where the braille start indicators have implicit scopes.
+
+
  
