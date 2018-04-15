@@ -15,7 +15,7 @@ The differencs between the use of XML-style  markup and UEB indicators is  illus
 
 (4) `A <b>very nice day.</b>`  would be rendered as: A <b>very nice day.</b>
 
-  Here the same four examples are shown in pseudo-uncontracted braille where the letters SS, WW, PP, and TT have been used to represent the braille indicators. (Most braille indicator symbols use several braille cells. The UEB bold typeform symbol indicators each use two braille cells.)
+  Here the same four examples are shown in pseudo-uncontracted braille where the letters SS, WW, PP, and TT  represent the Symbol, Word, Pattern and Terminator braille indicators respectively. (Most braille indicator symbols use several braille cells; the UEB bold typeform symbol indicators each use two braille cells.)
 
 (1) `A SSvery nice day.` 
 
