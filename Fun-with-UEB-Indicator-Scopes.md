@@ -4,7 +4,8 @@ This implementation of indicators differs from what is used in XML-based markup 
 
 [Although this Wiki is intended primarily for persons familiar with braille it is probably worth pointing out that braille indicators aren't used to instruct an application how to render braille source as, for example, the way markup in HTML source instructs a browser. The markup symbols are a simply part of the braille text to be interpreted by the braille reader which of course adds clutter. The different versions of an indicator are intended to minimize clutter.]
 
-The complexity of correcting generating or interpreting UEB indicators can be illustrated in four examples of the use of XML-style bold typeform markup. 
+The differencs between the use of XML-style  markup and UEB indicators is  illustrated in the following examples of bold typeform markup. The first four examples show HTML-like source followed by how it would typically be rendered.
+
 
 (1) `A <b>v</b>ery nice day.`  would be rendered as: A <b>v</b>ery nice day.
 
