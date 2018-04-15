@@ -2,7 +2,7 @@ Indicators are the braille equivalent of markup. UEB has more than 50 indicators
 
 This implementation of indicators differs from what is used in XML-based markup languages. XML markup tags come in sets of two: a start tag and a matching end tag by which it is always terminated independently of the number of characters in the run of text affected by the markup.
 
-[Although this Wiki is intended primarily for persons familiar with braille it is probably worth pointing out that braille indicators aren't used to instruct an application how to render braille source as, for example, the way markup in HTML source instructs a browser. The markup symbols are a simply part of the braille text to be interpreted by the braille reader which of course adds clutter. The different versions of an indicator are intended to minimize clutter.]
+[Although this Wiki is intended primarily for persons familiar with braille it is probably worth pointing out that braille indicators aren't used to instruct an application how to render braille source as, for example, the way markup in HTML source instructs a browser. Since the nature tactile reading necessitates uniformity in the rendering of characters, any markup symbols are a simply part of the braille text to be interpreted by the braille reader. This of course adds clutter which is minimized to the extent possible by the different versions of an indicator that depend on scope..]
 
 The differencs between the use of XML-style  markup and UEB indicators is  illustrated in the following examples of bold typeform markup. The first four examples show HTML-like source followed a typical rendering.
 
