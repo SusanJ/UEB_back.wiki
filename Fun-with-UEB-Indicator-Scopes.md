@@ -2,13 +2,13 @@ Indicators are the braille equivalent of markup. UEB has more than 50 indicators
 
 This implementation of indicators differs from what is used in XML-based markup languages. XML markup tags come in sets of two: a start tag and a matching end tag by which it is always terminated independently of the number of characters in the run of text affected by the markup.
 
-The use of indicators in UEB amd other braille systems is essential  to compensate for the small number of braille cells in contrast to the large number of print characters in even simple print documents. Umderstanding and using braille indicators is too big a subject to cover in a short article.  As the ttile suggests, the focus of this article is indicator scoping. The  braille indicators to represent different print typeforms make a good introduction to those topic because thier scoping rules are similar  to those of other braille indicators but, unlike other braille indicators including the numeric indicator, they have print analogues that shoud make examples easier to understand.
+The purpose and use of indicators in UEB amd other braille systems is essential  to compensate for the small number of braille cells in contrast to the large number of print characters in even simple print documents. However, this is too big a subject to cover in a short article.  As the title suggests, the focus of this article is indicator scoping rules. Those  braille indicators used to represent different print typeforms make a good introduction to this topic because thier scoping rules are similar  to those of other braille indicators but, unlike other braille indicators including the numeric indicator, they have print analogues that should make examples easier to follow.
 
-[Although this Wiki is intended primarily for persons familiar with braille it is probably worth pointing out that braille typeform indicators aren't for instructing an application how to render braille source as, for example, the way markup in HTML source instructs a browser. This is because the nature of tactile reading necessitates consistency in the rendering of the braille cells. In other words, any typeform (or other) indicator symbols are a simply part of the braille text to be interpreted by the braille reader. This of course adds clutter which is minimized to the extent possible by the different versions of an indicator that depend on scope.
+[Although this Wiki is intended primarily for persons familiar with braille it is probably worth pointing out that braille typeform indicators aren't for instructing an application how to render braille source as, for example, the way markup in HTML source instructs a browser. This is because the nature of tactile reading necessitates consistency in the rendering of the braille cells. In other words, any typeform (or other) indicator symbols are simply part of the braille text to be read and interpreted by the braille reader. The intent of having different versions of an indicator is to facilitate reading by minimizing the clutter associated with indicator use.
 
 On a related note, I've been asked by persons unfamiliar with braille why bother with typeform markup if it doesn't affect the appearance of the braille.  There are of course many answers.  One is that special typeforms sometimes have a semantic purpose. Another is that there are various reasons why a braille user might want a facsimile transcription of a print document.]
 
-The differencs between the use of XML-style  markup and UEB indicators is  illustrated in the following examples of bold typeform markup. The first four examples show HTML-like source followed a typical rendering.
+The differencs between the use of XML-style  typeform markup and UEB typeform indicators is  illustrated in the following examples of bold typeform markup. The first four examples show HTML-like source followed a typical visual rendering.
 
 
 (1) `A <b>v</b>ery nice day.`  would be rendered as: A <b>v</b>ery nice day.
@@ -19,7 +19,7 @@ The differencs between the use of XML-style  markup and UEB indicators is  illus
 
 (4) `A <b>very nice day.</b>`  would be rendered as: A <b>very nice day.</b>
 
-  Here the same four examples are shown in pseudo-uncontracted braille where the letters SS, WW, PP, and TT  represent the Symbol, Word, Pattern and Terminator braille indicators respectively. (Most braille indicator symbols use several braille cells; the UEB bold typeform symbol indicators each use two braille cells.)
+  Next  the same four examples are shown in pseudo-uncontracted braille where the letters SS, WW, PP, and TT  represent the Symbol, Word, Pattern and Terminator braille indicators respectively. (Most braille indicator symbols use several braille cells; the UEB bold typeform symbol indicators each use two braille cells.)
 
 (1) `A SSvery nice day.` 
 
@@ -29,12 +29,12 @@ The differencs between the use of XML-style  markup and UEB indicators is  illus
 
 (4) `A PPvery nice day.TT` 
 
-The use of different versions depending on the scope of a braille indicator adds to the difficulty of automating the translation of print to braille and also of automating the backtranslation of braille to print although the biggest difficulty is taking into account the impact of braille indicators that don't have print analogues.
+The use of different versions depending on the scope of a braille indicator adds to the difficulty of automating the translation of print to braille and also of automating the backtranslation of braille to print although taking into account the impact of braille indicators that don't have print analogues is a more complex issue.
 
-Even typeform indicators present problems. When  translating print source marked up with typeform tags to braille the print markup tags can't simply be translated to the corresponding braille symbols because
-their scopes have to be taken into account in order to determine the correct version of the corresponding braille start symbol and whether or not an explicit termination indicator is required. 
+Scoping rules affect the translation of print source marked up with typeform tags to braille in two ways. In the first place, the amount of affected text has to be taken into account
+in order to determine which version of the corredponding braille start symbol to use.  Then, in the case that a word indicator is the appropriate one, it is also necessary to determine whether or not an explicit termination indicator is required. (It is not correct braille to use a termination indicator when it is not required.)
 
-During backtranslation any typeform start and termination indicators can of course be easily replaced with the corresponding markup specified by the particular format of the electronic print output.  However, it isn't as straightforward to devise and implement an algorithm for determining where to insert explicit print terminating markup in those cases where the braille start indicators have implicit scopes. 
+Implicit scoping rules for typeform indicators are the ones that have the biggest impact on backtranslation primarily because of the need to devise and implement algorithms for recognizing which start indicators have implicit scopes and then determining where to insert the corresponding explicit print terminating markup. Typeform start indicators and termination indicators can of course be easily replaced with the corresponding markup specified by the particular format of the electronic print output.
 
 
  
