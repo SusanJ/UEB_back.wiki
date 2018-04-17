@@ -31,10 +31,11 @@ The differencs between the use of XML-style  typeform markup and UEB typeform in
 
 Although the use of different versions depending on the scope of a braille indicator is intended to make reading braille easier for a human, it adds to the difficulty of automating the backtranslation of braille to print as well as automating the translation of print to braille.  (Other indicator-related issues also add to the difficulty of automating backtranslation and translation.)
 
-Scoping rules affect the translation of print source which is marked up with typeform tags to braille in at least two ways. In the first place, the amount of affected text has to be taken into account
-in order to determine which version of the corresponding braille start symbol to use.  (For other types of indicators the nature of the affected text also has to be taken into account.)  Second, in those cases where a word indicator is the appropriate one, it is also necessary to determine whether or not an explicit termination indicator is required. (It is not correct braille to use a termination indicator when it is not required.)
+Scoping rules for typeform indicators affect the automated backtranslation of braille to print primarily because of the need to devise and implement algorithms for recognizing which start indicators have implicit scopes and determining where to insert the corresponding explicit print terminating markup. The symbols for the typeform start indicators and termination indicators can of course be easily replaced with the corresponding markup specified by the particular format of the electronic print output.
 
-Implicit scoping rules for typeform indicators are the ones that have the biggest impact on backtranslation primarily because of the need to devise and implement algorithms for recognizing which start indicators have implicit scopes and then determining where to insert the corresponding explicit print terminating markup. Typeform start indicators and termination indicators can of course be easily replaced with the corresponding markup specified by the particular format of the electronic print output.
+Scoping rules affect the automated translation of tagged print source to braille in at least two ways. In the first place, the amount of affected text has to be taken into account
+in order to determine which version of the corresponding braille start symbol to use.  (For certain ther types of indicators the nature of the affected text also has to be taken into account.)  Second, in those cases where a word indicator is the appropriate one, it is necessary to determine whether or not an explicit termination indicator is required since it is not correct braille to use a termination indicator when not required.
+
 
 
  
