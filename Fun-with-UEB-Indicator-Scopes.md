@@ -8,7 +8,7 @@ The purpose and use of indicators in UEB amd other braille systems is essential 
 
 On a related note, I've been asked by persons unfamiliar with braille why bother with typeform markup if it doesn't affect the appearance of the braille.  There are of course many answers.  One is that special typeforms sometimes have a semantic purpose. Another is that there are various reasons why a braille user might want a facsimile transcription of a print document.]
 
-The differencs between the use of XML-style  typeform markup and UEB typeform indicators is  illustrated in the following examples of bold typeform markup. The first four examples show HTML-like source followed a typical visual rendering.
+The differencs between the use of XML-style  typeform markup and UEB typeform indicators is  illustrated in the following examples of bold typeform markup. The first four examples show HTML-like source followed by a typical visual rendering.
 
 
 (1) `A <b>v</b>ery nice day.`  would be rendered as: A <b>v</b>ery nice day.
@@ -19,7 +19,7 @@ The differencs between the use of XML-style  typeform markup and UEB typeform in
 
 (4) `A <b>very nice day.</b>`  would be rendered as: A <b>very nice day.</b>
 
-  Next  the same four examples are shown in pseudo-uncontracted braille where the letters SS, WW, PP, and TT  represent the Symbol, Word, Pattern and Terminator braille indicators respectively. (Most braille indicator symbols use several braille cells; the UEB bold typeform symbol indicators each use two braille cells.)
+  Next  the same four examples are shown in pseudo-uncontracted braille where the letters SS, WW, PP, and TT  represent the Symbol, Word, Pattern and Terminator braille indicators respectively. (Most braille indicator symbols use several braille cells;  UEB bold typeform symbol indicators each use two braille cells.)
 
 (1) `A SSvery nice day.` 
 
@@ -29,10 +29,10 @@ The differencs between the use of XML-style  typeform markup and UEB typeform in
 
 (4) `A PPvery nice day.TT` 
 
-The use of different versions depending on the scope of a braille indicator adds to the difficulty of automating the translation of print to braille and also of automating the backtranslation of braille to print although taking into account the impact of braille indicators that don't have print analogues is a more complex issue.
+Although the use of different versions depending on the scope of a braille indicator is intended to make reading braille easier for a human, it adds to the difficulty of automating the backtranslation of braille to print as well as automating the translation of print to braille.  (Other indicator-related issues also add to the difficulty of automating backtranslation and translation.)
 
-Scoping rules affect the translation of print source marked up with typeform tags to braille in two ways. In the first place, the amount of affected text has to be taken into account
-in order to determine which version of the corredponding braille start symbol to use.  Then, in the case that a word indicator is the appropriate one, it is also necessary to determine whether or not an explicit termination indicator is required. (It is not correct braille to use a termination indicator when it is not required.)
+Scoping rules affect the translation of print source which is marked up with typeform tags to braille in at least two ways. In the first place, the amount of affected text has to be taken into account
+in order to determine which version of the corresponding braille start symbol to use.  (For other types of indicators the nature of the affected text also has to be taken into account.)  Second, in those cases where a word indicator is the appropriate one, it is also necessary to determine whether or not an explicit termination indicator is required. (It is not correct braille to use a termination indicator when it is not required.)
 
 Implicit scoping rules for typeform indicators are the ones that have the biggest impact on backtranslation primarily because of the need to devise and implement algorithms for recognizing which start indicators have implicit scopes and then determining where to insert the corresponding explicit print terminating markup. Typeform start indicators and termination indicators can of course be easily replaced with the corresponding markup specified by the particular format of the electronic print output.
 
