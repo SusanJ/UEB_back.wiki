@@ -4,7 +4,7 @@ UEB uses what it calls *modifiers* to represent letters other than the Basic Lat
 
 The braille reader who has memorized the modifiers thus knows the visual appearance of a modified letter and may be able to guess its official Unicode designation and thereby discover its Unicode character code.  Of course the downside is that if a word containing one or more of these additional letters is used several times in a document, it can get tedious to keep reading the extra symbols.
 
-Here is how Dr. Nemeth addressed this issue in his NUBS code, his modernized version of the Nemeth code, which BANA chose not to adopt.
+Here is how Dr. Nemeth addressed this issue in his NUBS code, his modernized version of the Nemeth code, which BANA considered as an alternative to UEB but chose not to adopt.
 
 >The literary code provides a generic accent mark which informs the reader that a letter is accented, but it provides no information as to the nature of the accent mark nor of its position above or below the letter that it affects.  This information is readily available to the print reader.
 
