@@ -1,0 +1,5 @@
+This article addresses the capitalization of English letters in UEB.
+
+The one-cell braille symbols for the 26 English letters represent the small letters. Individual capital letters, i.e, capital letters not in contact with small letters, are represented by two-cell symbols which consist of  a dot-6 prefix cell followed by the cell which would otherwise be the symbol for the corresponding small letter. (Dot-6 has long been used for this purpose; it was formerly referred to as "single caps".) Appreciationg that individual capital letters are represented in UEB by two-cell symbols and not by the same sequence of braille cells considered as an indicator followed by a one-cell symbol is important to understanding the overall implementation of UEB.  However, this distinction likely makes little difference to the braille reader.
+
+[symbols-sequence](https://github.com/SusanJ/UEB_back/wiki/What-is-a-UEB-Symbols-Sequence%3F)
