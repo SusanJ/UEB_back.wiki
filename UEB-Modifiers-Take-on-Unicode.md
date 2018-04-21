@@ -8,7 +8,7 @@ The braille reader who has memorized the modifiers thus knows the visual appeara
 
  
 
-Here is how Dr. Nemeth addressed this issue in his NUBS code, his modernized version of the Nemeth code, which BANA considered as an alternative to UEB but chose not to adopt.
+Here is how Dr. Nemeth addressed this issue in the NUBS code, his modernized version of his Nemeth code, which BANA considered as an alternative to UEB but chose not to adopt.
 
 >The literary code provides a generic accent mark which informs the reader that a letter is accented, but it provides no information as to the nature of the accent mark nor of its position above or below the letter that it affects.  This information is readily available to the print reader.
 
