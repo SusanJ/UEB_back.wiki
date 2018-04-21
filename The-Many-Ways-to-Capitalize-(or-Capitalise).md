@@ -6,6 +6,6 @@ Actually, what I've already written can be a bit misleading.  The rules actually
 
 >8.3.2 Place the prefix dot 6 before a contraction when only its first letter is capitalised.
 
-Sequences of capital letters are represented as detailed in Rulebook Sec. 8 by using either the capitals word indicator or the capitals passage indicator. The latter indicator is used whenever the only letters in three or more  [symbols-sequences](https://github.com/SusanJ/UEB_back/wiki/What-is-a-UEB-Symbols-Sequence%3F) are capital letters.  However, the sequences may contain any number of non-alphabetic symbols. A capitals passage is always terminated by the capitals terminator.
+Sequences of capital letters are represented as detailed in Rulebook Sec. 8 by using either the capitals word indicator or the capitals passage indicator. The latter indicator is used whenever the only letters in three or more consecutive  [symbols-sequences](https://github.com/SusanJ/UEB_back/wiki/What-is-a-UEB-Symbols-Sequence%3F) are capital letters.  However, the symbol-sequences may contain any number of non-alphabetic symbols. A capitals passage is always terminated by the capitals terminator.
 
-The capitals word indicator is used to represent a sequence of two or more adjacent capital letters in situations where the capitals passage indicator can't be used.
+The capitals word indicator is used to represent a sequence of two or more *adjacent* capital letters in situations where the capitals passage indicator can't be used.
